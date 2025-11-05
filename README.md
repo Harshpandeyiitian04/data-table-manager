@@ -58,4 +58,4 @@ This project is open source and available under the MIT License.
 
 ---
 
-Built with ❤️ for better data management
+Built with ❤️ for harsh pandey
