@@ -20,7 +20,6 @@ Welcome to Data Table Manager - your modern solution for handling and visualizin
 
 1. Clone and install dependencies:
 ```bash
-git clone [your-repo-url]
 cd data-table-manager
 npm install
 ```
